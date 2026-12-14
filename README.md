@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:1e3a8a&height=180&section=header&text=DesiHomes&fontSize=52&fontColor=ffffff&desc=Full-stack%20real%20estate%20platform%20for%20Pakistan&descAlignY=68" alt="DesiHomes banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:1e3a8a&height=180&section=header&text=DesiHomes&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Full-stack%20real%20estate%20platform%20for%20Pakistan&descAlignY=55" alt="DesiHomes banner" width="100%" />
 
 # DesiHomes — Full-Stack Real Estate Platform for Pakistan
 
